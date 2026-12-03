@@ -178,7 +178,14 @@ p{font-size:18px;color:var(--mu)}
   <h2>Vamos conversar?</h2>
   <p style="color:var(--cr);margin-top:10px">Fábio Costa · Diretor Comercial · KeepCoding</p>
   <a class="cta" href="https://wa.me/5532999430013" target="_blank" rel="noopener">📞 (32) 99943-0013</a>
+  <p style="margin-top:14px"><a id="share" class="cta" style="background:transparent;border:2px solid var(--ac)" href="https://wa.me/?text=Portf%C3%B3lio%20KeepCoding%20para%20a%20Sul%20Minas%3A%20https%3A%2F%2Fkeepcoding-ai.github.io%2Fportfolio-sulminas%2F" target="_blank" rel="noopener">🔗 Compartilhar este portfólio</a></p>
+  <p style="margin-top:12px;font-size:15px;color:var(--cr)">https://keepcoding-ai.github.io/portfolio-sulminas/</p>
   <p style="margin-top:16px"><a href="https://keepcoding.ai" style="font-size:17px">keepcoding.ai</a></p>
 </footer>
+<script>
+document.getElementById('share').addEventListener('click',function(e){
+  if(navigator.share){e.preventDefault();navigator.share({title:'KeepCoding · Portfólio para a Sul Minas',url:'https://keepcoding-ai.github.io/portfolio-sulminas/'}).catch(function(){});}
+});
+</script>
 </body>
 </html>
